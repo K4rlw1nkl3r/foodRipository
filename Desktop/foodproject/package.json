@@ -1,0 +1,19 @@
+{
+  "name": "fast-food",
+  "version": "1.0.0",
+  "description": "progetto sul cibo per il corso di programmazione web",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "mongoose": "^8.17.0"
+  }
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrazione - FastFood</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="register-container">
+        <h2>Registrazione</h2>
+        <form id="registrationForm">
+
+            <!-- Campi comuni a tutti gli utenti -->
+            <div class="form-group">
+                <label for="username">Nome Utente</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="form-group">
+                <label>Seleziona la tipologia di utenza:</label>
+                <div class="role-selection">
+                    <input type="radio" id="cliente" name="role" value="cliente" required>
+                    <label for="cliente">Cliente</label>
+                    
+                    <input type="radio" id="ristoratore" name="role" value="ristoratore" required>
+                    <label for="ristoratore">Ristoratore</label>
+                </div>
+            </div>
+
+            <!-- Campi specifici per il cliente (nascosti di default) -->
+            <div id="cliente-fields" style="display: none;">
+                <h3>Dati Cliente</h3>
+                <div class="form-group">
+                    <label for="nomeCliente">Nome</label>
+                    <input type="text" id="nomeCliente" name="nomeCliente">
+                </div>
+                <div class="form-group">
+                    <label for="cognomeCliente">Cognome</label>
+                    <input type="text" id="cognomeCliente" name="cognomeCliente">
+                </div>
+                <!-- Aggiungi qui i campi per le informazioni di pagamento se richiesto -->
+            </div>
+
+            <!-- Campi specifici per il ristoratore (nascosti di default) -->
+            <div id="ristoratore-fields" style="display: none;">
+                <h3>Dati Ristoratore</h3>
+                <div class="form-group">
+                    <label for="nomeRistorante">Nome Ristorante</label>
+                    <input type="text" id="nomeRistorante" name="nomeRistorante">
+                </div>
+                <div class="form-group">
+                    <label for="partitaIva">Partita IVA</label>
+                    <input type="text" id="partitaIva" name="partitaIva">
+                </div>
+                <div class="form-group">
+                    <label for="telefonoRistoratore">Telefono</label>
+                    <input type="tel" id="telefonoRistoratore" name="telefonoRistoratore">
+                </div>
+                <div class="form-group">
+                    <label for="indirizzoRistorante">Indirizzo</label>
+                    <input type="text" id="indirizzoRistorante" name="indirizzoRistorante">
+                </div>
+            </div>
+
+            <button type="submit">Registrati</button>
+        </form>
+    </div>
+
+    <script src="js/registarti.js"></script>
+
+</body>
+</html>
