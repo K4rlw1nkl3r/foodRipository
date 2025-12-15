@@ -3,7 +3,7 @@ import express from 'express'; // Framework per la creazione di app web
 import mongoose from 'mongoose'; // ODM (Object Data Modeling) per MongoDB
 import path from 'path'; // Utility per lavorare con i percorsi dei file
 import { fileURLToPath } from 'url'; // Per risolvere __dirname in moduli ES
-import session from 'express-session'; // Middleware per la gestione delle sessioni
+import session from 'express-session'; // Middleware per la gestione delle sessioni :)
 
 // Importa i modelli e i dati iniziali
 import Restaurant from './backend/models/Restaurant.js';
